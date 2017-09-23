@@ -1,3 +1,5 @@
-Welcome to the ASL4aii1718 wiki!
+Questo repository contiene i file dei pannelli di Iren
 
-Uso di GitHub
+Nel 2017-18 sono coinvolte le classi 5aii e 4aii.
+
+
